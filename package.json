@@ -1,0 +1,20 @@
+{
+  "name": "codex-auth-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal-use POC for testing ChatGPT/Codex OAuth access with simple prompts.",
+  "scripts": {
+    "login": "node src/cli.js login",
+    "status": "node src/cli.js status",
+    "prompt": "node src/cli.js prompt",
+    "server": "node src/server.js",
+    "test-link": "node src/cli.js test-link",
+    "test-json": "node src/cli.js test-json",
+    "logout": "node src/cli.js logout"
+  },
+  "dependencies": {
+    "@openai/codex": "^0.130.0",
+    "opencode-openai-codex-auth": "^4.4.0"
+  }
+}
